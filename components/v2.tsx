@@ -12,19 +12,19 @@ const V2 = () => {
     // Real experience data from resume
     const experience = [
         {
-            role: "Front End Developer",
+            role: "Frontend Developer",
             company: "Arravo",
-            duration: "2024-Present"
+            duration: "Aug 2024 – Present"
         },
         {
-            role: "Front End Engineer",
-            company: "USA Afrika",
-            duration: "2022-2024"
+            role: "Frontend Engineer",
+            company: "Platuni",
+            duration: "Feb 2026 – Present"
         },
         {
-            role: "Front End Engineer",
-            company: "HealthGO ICT",
-            duration: "2021-2022"
+            role: "Frontend & Mobile Developer (Contract)",
+            company: "Flit Migrate",
+            duration: "Sep 2025 – Jan 2026"
         }
     ];
 
@@ -51,7 +51,7 @@ const V2 = () => {
                             <div className="counterapi m-h-2xl" aria-readonly></div>
 
                             <h1 className='md:text-7xl text-6xl font-extra-bold'>DEV⚡BEN </h1>
-                            <p className='text-md font-bold mt-3'>Front-end developer 💡 building the future of the web 🌐 one pixel at a time 🖥️.</p>
+                            <p className='text-md font-bold mt-3'>Frontend &amp; mobile developer building accessible, responsive products.</p>
                         </div>
                 <div className="grid md:grid-cols-3 grid-cols-2 md:grid-rows-3 gap-2 md:p-5 py-3 bg-[#000000] min-h-screen text-white">
                     {/* Top Row */}
@@ -65,11 +65,11 @@ const V2 = () => {
                         <div className="col-span-2 flex flex-col gap-4 p-4 rounded-lg border-[1px] border-gray-600 bg-[#1D8D0BC]">
                             <h1 className='font-bold text-3xl text-left'>About DevBen</h1>
                             <p className='text-sm italic font-sans'>
-                                Front-End Developer with 4+ years experience crafting user-centric interfaces.
-                                Proven track record in React, Next.js, and Vue ecosystems. Passionate about
-                                performance optimization and real-time features. Based in Lagos.
+                                Software Engineering undergraduate based in Lagos, building frontend and mobile products
+                                with React, Next.js, React Native, and TypeScript. Recent work includes scheduling interfaces,
+                                a cross-platform migration product, and a blood-donation app.
                             </p>
-                            <p><b>Note:</b> If you&apos;re HR my real live project with a companies is listed in my resume. <Link href="https://docs.google.com/document/d/1WidIvQFaoEk4hObhewfCrJE5Nvjm-poMyW-VytxuPfQ/edit?usp=sharing" className="text-green-400 text-sm hover:underline">DevBen.resume</Link> </p>
+                            <p>For more on my professional experience and projects, see my <Link href="https://docs.google.com/document/d/1WidIvQFaoEk4hObhewfCrJE5Nvjm-poMyW-VytxuPfQ/edit?usp=sharing" className="text-green-400 text-sm hover:underline">resume</Link>.</p>
                         </div>
                         <div className="col-span-1 row-span-1 bg-[#1D8D0BC] p-6 rounded-lg border-[1px] border-gray-600 flex flex-col items-center justify-center">
                             <Image
@@ -152,13 +152,13 @@ const V2 = () => {
                                     <span className="text-xs">TypeScript</span>
                                 </div>
                             </div>
-                            <p className='text-xs p-1 bg-green-800 text-white rounded-lg mt-4'> <i className='italic text-xs'>React Native will be added to the core stack soon </i></p>
+                            <p className='text-xs p-1 bg-green-800 text-white rounded-lg mt-4'> <i className='italic text-xs'>React Native · Cross-platform mobile apps</i></p>
                         </div>
                         <div className=" hidden md:flex flex-col item-center justify-center text-center col-span-3 row-span-1 bg-[#1D8D0BC] p-6 rounded-lg border-[1px] border-gray-600">
                             <div className="counterapi m-h-2xl" aria-readonly></div>
 
                             <h1 className='text-7xl font-extra-bold'>DEV⚡BEN </h1>
-                            <p className='text-md font-bold mt-3'>Front-end developer 💡 building the future of the web 🌐 one pixel at a time 🖥️.</p>
+                            <p className='text-md font-bold mt-3'>Frontend &amp; mobile developer building accessible, responsive products.</p>
                         </div>
                     </motion.div>
 
@@ -169,7 +169,7 @@ const V2 = () => {
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ duration: 0.5 }}
                     >
-                        <h2 className="text-2xl font-bold mb-4">Professional Journey</h2>
+                        <h2 className="text-2xl font-bold mb-4">Selected Experience</h2>
                         <div className="space-y-6">
                             {experience.map((exp, index) => (
                                 <div key={index} className="relative pl-6 border-l-2 border-green-500">
@@ -211,7 +211,7 @@ const V2 = () => {
                             </div>
                             <div className="flex items-center space-x-2">
                                 <SiReactos className="text-2xl text-purple-500" />
-                                <span>Intermediate React Native </span>
+                                <span>React Native mobile development</span>
                             </div>
                         </div>
                     </motion.div>

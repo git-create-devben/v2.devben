@@ -2,8 +2,8 @@
 import Image from 'next/image';
 import React from 'react';
 import { motion } from "framer-motion"
-import { FaReact, FaVuejs } from 'react-icons/fa';
-import { SiNextdotjs, SiNuxtdotjs, SiTailwindcss, SiTypescript, SiRedux, SiNestjs, SiReactos } from 'react-icons/si';
+import { FaReact, FaVuejs, FaDatabase, FaCode, FaLanguage } from 'react-icons/fa';
+import { SiNextdotjs, SiNuxtdotjs, SiTailwindcss, SiTypescript } from 'react-icons/si';
 import Devben from "@/public/devben.jpg";
 import CareMoreImage from "@/public/caremore.png";
 import Link from 'next/link';
@@ -202,16 +202,16 @@ const V2 = () => {
                         <h3 className="font-bold mb-3">📚 Currently Exploring</h3>
                         <div className="flex flex-col text-left gap-4 ">
                             <div className="flex items-center space-x-2">
-                                <SiRedux className="text-2xl text-purple-500" />
-                                <span>Advanced State Management</span>
+                                <FaDatabase className="text-2xl text-purple-500" />
+                                <span>Data Engineering</span>
                             </div>
                             <div className="flex items-center space-x-2">
-                                <SiNestjs className="text-2xl text-purple-500" />
-                                <span>Nest Js </span>
+                                <FaCode className="text-2xl text-purple-500" />
+                                <span>Python &amp; SQL projects</span>
                             </div>
                             <div className="flex items-center space-x-2">
-                                <SiReactos className="text-2xl text-purple-500" />
-                                <span>React Native mobile development</span>
+                                <FaLanguage className="text-2xl text-purple-500" />
+                                <span>Currently learning French</span>
                             </div>
                         </div>
                     </motion.div>
